@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElectricityBillManagementGUI", "ElectricityBillManagementGUI\ElectricityBillManagementGUI.csproj", "{C8CE62A1-98AB-40F9-BC54-C0E26DEDFD44}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C8CE62A1-98AB-40F9-BC54-C0E26DEDFD44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8CE62A1-98AB-40F9-BC54-C0E26DEDFD44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8CE62A1-98AB-40F9-BC54-C0E26DEDFD44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8CE62A1-98AB-40F9-BC54-C0E26DEDFD44}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D7E12E6E-252F-46EF-AEA2-4F9DC06D9A4F}
+	EndGlobalSection
+EndGlobal
